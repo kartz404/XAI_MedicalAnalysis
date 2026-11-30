@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.log
+
+# Secrets
+.env
+!.env.example
+
+# Node
+node_modules/
+frontend/dist/
+
+# Large model weights (>100 MB, over GitHub's file limit) - share separately
+*.pth
+*.pt
+*.bin
+*.safetensors
+!backend/weights/temporal_lstm.pth
+
+# Real patient documents and local patient database - never publish
+Dataset/
+*.db
+
+# Editor / OS
+.vscode/
+.pyre_configuration
+.DS_Store
+Thumbs.db

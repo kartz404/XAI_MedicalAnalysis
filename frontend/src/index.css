@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --primary: #0ea5e9;
+        --primary-dark: #0284c7;
+        --text-main: #0f172a;
+        --text-muted: #64748b;
+        --bg-color: #f0f9ff;
+    }
+
+    body {
+        margin: 0;
+        min-width: 320px;
+        min-height: 100vh;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: #0f172a;
+        color: white;
+        -webkit-font-smoothing: antialiased;
+    }
+}
+
+@layer components {
+    .app-container {
+        width: 100%;
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    /* Glass Effects */
+    .glass-card {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(16px);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        border-radius: 1rem;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+        padding: 2rem;
+    }
+
+    .upload-card {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(16px);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        border-radius: 1rem;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+        padding: 2rem;
+        margin: 2rem auto;
+        width: 100%;
+        max-width: 42rem;
+    }
+
+    .result-card {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(16px);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        border-radius: 1rem;
+        padding: 2rem;
+        width: 100%;
+    }
+
+    /* Utilities */
+    .subtitle {
+        color: var(--text-muted);
+        font-size: 1.125rem;
+        line-height: 1.75;
+    }
+
+    .error-text {
+        color: #ef4444;
+        background-color: #fef2f2;
+        border: 1px solid #fee2e2;
+        padding: 0.75rem;
+        border-radius: 0.5rem;
+        margin-top: 1rem;
+        font-size: 0.875rem;
+        font-weight: 500;
+    }
+}
+
+.animate-fadeIn {
+    animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
